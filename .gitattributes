@@ -1,2 +1,4 @@
 *.zip filter=lfs diff=lfs merge=lfs -text
 hub/* filter=lfs diff=lfs merge=lfs -text
+Bridgehub filter=lfs diff=lfs merge=lfs -text
+velocity filter=lfs diff=lfs merge=lfs -text
